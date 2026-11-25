@@ -4,12 +4,6 @@
 
 This repository contains __slides__, __notebooks__, and __datasets__ for the __Machine Learning University (MLU) Computer Vision__ class. Our mission is to make Machine Learning accessible to everyone. We have courses available across many topics of machine learning and believe knowledge of ML can be a key enabler for success. This class is designed to help you get started with Computer Vision, learn about widely used Machine Learning techniques, and apply them to real-world problems.
 
-## YouTube
-
-Watch all Computer Vision class video recordings in this [YouTube playlist](https://www.youtube.com/playlist?list=PL8P_Z6C4GcuU4knhhCouJujFZ2tTqU-Ta) from our [YouTube channel](https://www.youtube.com/channel/UC12LqyqTQYbXatYS9AA7Nuw/playlists).
-
-[![Playlist](https://img.youtube.com/vi/_6CFi2CO2AI/0.jpg)](https://www.youtube.com/playlist?list=PL8P_Z6C4GcuU4knhhCouJujFZ2tTqU-Ta)
-
 ## Course Overview
 
 There are three lectures and one final project for this class.
@@ -20,9 +14,9 @@ Lecture 1
 | :---: | ---: |
 | Intro to ML | - |
 | Intro to Computer Vision | - |
-| Neural Networks | [![Open In Studio Lab](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/aws-samples/aws-machine-learning-university-accelerated-cv/blob/main/notebooks/MLA-CV-DAY1-NN.ipynb)|
-| Convolutional Neural Networks | [![Open In Studio Lab](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/aws-samples/aws-machine-learning-university-accelerated-cv/blob/main/notebooks/MLA-CV-DAY1-CNN.ipynb)|
-| Final Project | [![Open In Studio Lab](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/aws-samples/aws-machine-learning-university-accelerated-cv/blob/main/notebooks/MLA-CV-DAY1-Final-Project.ipynb)|
+| Neural Networks |  |
+| Convolutional Neural Networks |  |
+| Final Project |  |
 
 Lecture 2
 
@@ -30,14 +24,14 @@ Lecture 2
 | :---: | ---: |
 | Image Datasets | - |
 | Training Neural Networks | - |
-| Modern CNNs: LeNet and AlexNet | [![Open In Studio Lab](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/aws-samples/aws-machine-learning-university-accelerated-cv/blob/main/notebooks/MLA-CV-DAY2-Transfer-Learning.ipynb)|
+| Modern CNNs: LeNet and AlexNet |  |
 
 Lecture 3
 
 | title | studio lab |
 | :---: | ---: |
-| Advanced CNNs: VGGNet and ResNet | [![Open In Studio Lab](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/aws-samples/aws-machine-learning-university-accelerated-cv/blob/main/notebooks/MLA-CV-DAY3-ResNet.ipynb) |
-| Object Detection | [![Open In Studio Lab](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/aws-samples/aws-machine-learning-university-accelerated-cv/blob/main/notebooks/MLA-CV-DAY3-YOLO.ipynb)|
+| Advanced CNNs: VGGNet and ResNet |  |
+| Object Detection |  |
 | Semantic Segmentation | - |
 
 __Final Project:__ Practice working with a "real-world" computer vision dataset for the final project. Final project dataset is in the [data/final_project_dataset folder](https://github.com/aws-samples/aws-machine-learning-university-accelerated-cv/tree/main/data/final_project_dataset). For more details on the final project, check out [this notebook](https://github.com/aws-samples/aws-machine-learning-university-accelerated-cv/blob/main/notebooks/MLA-CV-DAY1-Final-Project.ipynb).
