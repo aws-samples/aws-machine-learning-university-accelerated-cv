@@ -10,29 +10,29 @@ There are three lectures and one final project for this class.
 
 Lecture 1
 
-| title | studio lab |
-| :---: | ---: |
-| Intro to ML | - |
-| Intro to Computer Vision | - |
-| Neural Networks |  |
-| Convolutional Neural Networks |  |
-| Final Project |  |
+| title |
+| :---: |
+| Intro to ML |
+| Intro to Computer Vision |
+| Neural Networks |
+| Convolutional Neural Networks |
+| Final Project |
 
 Lecture 2
 
-| title | studio lab |
-| :---: | ---: |
-| Image Datasets | - |
-| Training Neural Networks | - |
-| Modern CNNs: LeNet and AlexNet |  |
+| title |
+| :---: |
+| Image Datasets |
+| Training Neural Networks |
+| Modern CNNs: LeNet and AlexNet |
 
 Lecture 3
 
-| title | studio lab |
-| :---: | ---: |
-| Advanced CNNs: VGGNet and ResNet |  |
-| Object Detection |  |
-| Semantic Segmentation | - |
+| title |
+| :---: |
+| Advanced CNNs: VGGNet and ResNet |
+| Object Detection |
+| Semantic Segmentation |
 
 __Final Project:__ Practice working with a "real-world" computer vision dataset for the final project. Final project dataset is in the [data/final_project_dataset folder](https://github.com/aws-samples/aws-machine-learning-university-accelerated-cv/tree/main/data/final_project_dataset). For more details on the final project, check out [this notebook](https://github.com/aws-samples/aws-machine-learning-university-accelerated-cv/blob/main/notebooks/MLA-CV-DAY1-Final-Project.ipynb).
 
